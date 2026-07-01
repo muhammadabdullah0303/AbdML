@@ -9,3 +9,6 @@ nltk
 optuna
 lifelines
 colorama
+pandas
+numpy
+matplotlib
